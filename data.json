@@ -442,7 +442,7 @@
       "vencimento": "2026-10-07",
       "origem": "venda",
       "vendaId": "mv6ptaj8",
-      "pago": false
+      "pago": true
     },
     {
       "id": "mv6q48wc-fc",
